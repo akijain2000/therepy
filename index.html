@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Therepy | A Second Brain for Therapy Continuity</title>
+    <meta
+      name="description"
+      content="A therapist-facing mockup for Therepy, a calm second-brain product that turns session transcripts into a living patient memory and sharper pre-session briefs."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top">
+          <span class="brand-mark">T</span>
+          <span>Therepy</span>
+        </a>
+        <nav class="site-nav">
+          <a href="#idea">The idea</a>
+          <a href="#flow">How it works</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#ask">The ask</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">A calm concept page for one therapist</p>
+            <h1>
+              A second brain for therapy continuity,
+              <span>not another note-taking app.</span>
+            </h1>
+            <p class="hero-lead">
+              Therepy is a private tool concept that turns session transcripts
+              into a living patient memory in the background, then uses that
+              memory to generate a much better pre-session brief before the next
+              call.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#ask">What I’m asking from you</a>
+              <a class="button button-secondary" href="#flow">See the workflow</a>
+            </div>
+            <ul class="hero-points">
+              <li>Built for continuity across many sessions</li>
+              <li>Designed to keep facts, hypotheses, and open questions separate</li>
+              <li>Meant to support the therapist, not replace the therapist</li>
+            </ul>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="signal-card">
+              <p class="signal-label">The core shift</p>
+              <p class="signal-quote">
+                Instead of “What happened last time?”, the therapist sees
+                “What changed, what still matters, and what might be worth
+                exploring now?”
+              </p>
+            </div>
+
+            <div class="mini-brief">
+              <div class="mini-brief-header">
+                <span>Pre-session brief</span>
+                <span class="pill">Session 8</span>
+              </div>
+              <div class="mini-brief-grid">
+                <article>
+                  <h3>What changed</h3>
+                  <p>Mother conflict is less central. Girlfriend tension is more central.</p>
+                </article>
+                <article>
+                  <h3>Recurring pattern</h3>
+                  <p>He uses humor when the topic shifts toward guilt and dependence.</p>
+                </article>
+                <article>
+                  <h3>Do not miss</h3>
+                  <p>The contradiction between “I want closeness” and “I disappear when needed.”</p>
+                </article>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section id="idea" class="section section-grid">
+          <div class="section-copy">
+            <p class="eyebrow">The product idea</p>
+            <h2>What this is trying to do</h2>
+            <p>
+              Most AI tools for therapists focus on notes, documentation, and
+              post-session summaries. This idea is different. The main value is
+              <strong>continuity</strong>.
+            </p>
+            <p>
+              After each session, Therepy updates a patient-specific memory
+              layer. Over time it builds a clearer picture of:
+            </p>
+            <ul class="check-list">
+              <li>who matters in the patient’s world</li>
+              <li>themes that keep resurfacing</li>
+              <li>contradictions that are ripening</li>
+              <li>unresolved threads worth revisiting</li>
+              <li>patterns that may be hypotheses, not facts</li>
+            </ul>
+            <p>
+              The therapist should not have to “work the system” to get value.
+              The value should appear first as a brief before the next session.
+            </p>
+          </div>
+
+          <div class="quote-stack">
+            <article class="quote-card">
+              <p class="quote-card-label">Not the point</p>
+              <p class="quote-card-copy">
+                “Store transcripts in a vault and summarize them.”
+              </p>
+            </article>
+            <article class="quote-card accent">
+              <p class="quote-card-label">The point</p>
+              <p class="quote-card-copy">
+                “Build a memory system that gets sharper over time and helps the
+                therapist re-enter the patient’s world faster.”
+              </p>
+            </article>
+            <article class="quote-card">
+              <p class="quote-card-label">Design principle</p>
+              <p class="quote-card-copy">
+                Facts, inferences, and open questions should never be blended
+                into one flat blob of “AI memory.”
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="flow" class="section">
+          <div class="section-head">
+            <p class="eyebrow">How it works</p>
+            <h2>The product in one loop</h2>
+            <p>
+              The simplest useful version is transcript in, memory update,
+              better brief out. The diagrams below show both the workflow and
+              the compounding effect across sessions.
+            </p>
+          </div>
+
+          <div class="diagram-grid">
+            <article class="diagram-card">
+              <div class="diagram-head">
+                <h3>System flow</h3>
+                <p>What happens after each session.</p>
+              </div>
+              <pre class="mermaid">
+flowchart LR
+    A["Session transcript"] --> B["Extractor"]
+    B --> C["Observed facts"]
+    B --> D["Inferred patterns"]
+    B --> E["Open questions"]
+    C --> F["Patient memory"]
+    D --> G["Therapist review"]
+    E --> G
+    G --> F
+    F --> H["Pre-session brief"]
+    H --> I["Therapist starts next session with context"]
+              </pre>
+            </article>
+
+            <article class="diagram-card">
+              <div class="diagram-head">
+                <h3>Compounding quality</h3>
+                <p>Why multiple sessions matter.</p>
+              </div>
+              <pre class="mermaid">
+flowchart TD
+    S1["Session 1"] --> M1["Thin memory"]
+    M1 --> B1["Generic brief"]
+    S2["Session 2"] --> M2["Richer memory"]
+    M2 --> B2["Sharper brief"]
+    S3["Session 3+"] --> M3["Longitudinal memory"]
+    M3 --> B3["Context-aware brief"]
+
+    M1 --> M2
+    M2 --> M3
+              </pre>
+            </article>
+
+            <article class="diagram-card diagram-card-wide">
+              <div class="diagram-head">
+                <h3>Trust model</h3>
+                <p>How the system avoids becoming a false-certainty machine.</p>
+              </div>
+              <pre class="mermaid">
+flowchart LR
+    O["Observed"] --> O1["Directly grounded in transcript"]
+    I["Inferred"] --> I1["Pattern or hypothesis"]
+    Q["Open"] --> Q1["Unresolved thread or question"]
+
+    O1 --> R["Can enter memory automatically with citation"]
+    I1 --> T["Needs therapist review"]
+    Q1 --> T
+              </pre>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-grid reverse">
+          <div class="section-copy">
+            <p class="eyebrow">What your therapist would actually see</p>
+            <h2>A brief-first experience</h2>
+            <p>
+              The goal is not to make the therapist browse a complicated graph.
+              The graph and wiki are the depth layer. The brief is the front
+              door.
+            </p>
+            <div class="split-list">
+              <article>
+                <h3>Before the session</h3>
+                <ul>
+                  <li>What changed since last time</li>
+                  <li>Who is emotionally central right now</li>
+                  <li>Which unresolved thread is still live</li>
+                  <li>One contradiction worth paying attention to</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Behind the brief</h3>
+                <ul>
+                  <li>linked people and relationships</li>
+                  <li>recurring themes and loops</li>
+                  <li>facts vs inferences vs open questions</li>
+                  <li>citations back to the original session</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="browser-mockup">
+            <div class="browser-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-body">
+              <aside class="mock-nav">
+                <p class="mock-label">Patient</p>
+                <h3>Case timeline</h3>
+                <ul>
+                  <li>Session 05</li>
+                  <li>Session 06</li>
+                  <li>Session 07</li>
+                  <li class="active">Session 08</li>
+                </ul>
+              </aside>
+
+              <section class="mock-main">
+                <p class="mock-label">Brief for tomorrow</p>
+                <h3>The center of gravity has shifted</h3>
+                <ul>
+                  <li>Girlfriend conflict is now more active than mother conflict</li>
+                  <li>He minimizes anger, then leaks it through jokes</li>
+                  <li>The thread around dependency is still unresolved</li>
+                </ul>
+              </section>
+
+              <aside class="mock-side">
+                <p class="mock-label">Memory</p>
+                <div class="memory-pill observed">Observed</div>
+                <div class="memory-pill inferred">Inferred</div>
+                <div class="memory-pill open">Open</div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section id="benefits" class="section benefits">
+          <div class="section-head">
+            <p class="eyebrow">Why this could be useful</p>
+            <h2>Benefits for the therapist</h2>
+          </div>
+
+          <div class="benefit-grid">
+            <article class="benefit-card">
+              <h3>Less reloading time</h3>
+              <p>
+                Instead of mentally reconstructing a patient’s world from
+                scattered memory, the therapist starts from a structured brief.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <h3>Better continuity</h3>
+              <p>
+                Recurring threads do not disappear just because a week passed or
+                the patient came in focused on something new.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <h3>Cleaner thinking</h3>
+              <p>
+                Explicit separation between fact, hypothesis, and open question
+                reduces muddy AI confidence.
+              </p>
+            </article>
+            <article class="benefit-card">
+              <h3>More reflective preparation</h3>
+              <p>
+                The brief can surface where the therapist may want to gently pay
+                attention, not just what happened.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-grid">
+          <div class="section-copy">
+            <p class="eyebrow">What this is not</p>
+            <h2>Important boundaries</h2>
+            <p>
+              This concept is intentionally not trying to become an “AI
+              therapist.” It is not a clinical authority and not a replacement
+              for judgment.
+            </p>
+            <ul class="check-list muted">
+              <li>not making diagnostic decisions</li>
+              <li>not acting without therapist awareness</li>
+              <li>not flattening nuance into one official story</li>
+              <li>not assuming every pattern is true because it sounds smart</li>
+            </ul>
+          </div>
+
+          <div class="boundary-panel">
+            <article>
+              <p class="boundary-kicker">What it should do</p>
+              <p>
+                Help the therapist recover continuity, see patterns, and prepare
+                with more context.
+              </p>
+            </article>
+            <article>
+              <p class="boundary-kicker">What it should not do</p>
+              <p>
+                Pretend it understands the person better than the therapist or
+                turn uncertain interpretations into facts.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="ask" class="section ask-section">
+          <div class="section-head">
+            <p class="eyebrow">The ask</p>
+            <h2>What I’d love from you</h2>
+            <p>
+              This is still a concept. The main thing I want is your reaction as
+              a therapist, not your commitment to use a finished product.
+            </p>
+          </div>
+
+          <div class="ask-grid">
+            <article class="ask-card">
+              <h3>1. Does this solve a real pain?</h3>
+              <p>
+                Would a better pre-session brief genuinely help, or is this only
+                interesting in theory?
+              </p>
+            </article>
+            <article class="ask-card">
+              <h3>2. What feels useful vs uncomfortable?</h3>
+              <p>
+                Which parts feel supportive, and which parts would feel too
+                invasive, too speculative, or too distracting?
+              </p>
+            </article>
+            <article class="ask-card">
+              <h3>3. What trust bar would you need?</h3>
+              <p>
+                What privacy, review, consent, or traceability would need to be
+                true before this felt acceptable?
+              </p>
+            </article>
+            <article class="ask-card">
+              <h3>4. What should the first version absolutely not do?</h3>
+              <p>
+                I want to know the red flags early, before building the wrong
+                thing beautifully.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section closing">
+          <div class="closing-copy">
+            <p class="eyebrow">The point of the experiment</p>
+            <h2>
+              If this is worth building, the signal is simple:
+              <span>the brief gets meaningfully better as the memory compounds.</span>
+            </h2>
+            <p>
+              That is the whole test. Not whether the diagrams are clever. Not
+              whether the system can summarize. Whether session three feels more
+              helpful than session one because the product actually remembers
+              with structure.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
